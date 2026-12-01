@@ -1,0 +1,96 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: radial-gradient(circle at top, #2b2d6e, #12122b 70%);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app { text-align: center; padding: 24px; width: 100%; }
+
+h1 {
+  font-size: clamp(2rem, 6vw, 3.2rem);
+  margin-bottom: 24px;
+  letter-spacing: 1px;
+  text-shadow: 0 4px 16px rgba(255, 209, 102, .5);
+}
+
+.wheel-wrap {
+  position: relative;
+  width: min(90vw, 480px);
+  aspect-ratio: 1;
+  margin: 0 auto;
+}
+
+#wheel {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  box-shadow: 0 0 0 10px #ffd166, 0 0 0 16px #1d1d45, 0 20px 60px rgba(0,0,0,.6);
+}
+
+/* Pointer at the top */
+.pointer {
+  position: absolute;
+  top: -18px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0; height: 0;
+  border-left: 22px solid transparent;
+  border-right: 22px solid transparent;
+  border-top: 44px solid #fff;
+  filter: drop-shadow(0 4px 4px rgba(0,0,0,.5));
+  z-index: 3;
+}
+
+/* Centre SPIN button */
+.hub {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 22%; aspect-ratio: 1;
+  border-radius: 50%;
+  border: 6px solid #ffd166;
+  background: #1d1d45;
+  color: #ffd166;
+  font-weight: 800;
+  font-size: clamp(.9rem, 3vw, 1.3rem);
+  cursor: pointer;
+  z-index: 2;
+  transition: transform .15s;
+}
+.hub:hover:not(:disabled) { transform: translate(-50%, -50%) scale(1.06); }
+.hub:disabled { opacity: .6; cursor: not-allowed; }
+
+.status { margin-top: 28px; font-size: 1.1rem; opacity: .85; min-height: 1.5em; }
+
+/* Result popup */
+.modal {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,.65);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 10;
+}
+.modal.hidden { display: none; }
+.modal-card {
+  background: #fff; color: #222;
+  border-radius: 20px;
+  padding: 28px 32px;
+  width: min(90vw, 360px);
+  text-align: center;
+  animation: pop .35s ease-out;
+}
+.modal-card h2 { margin-bottom: 16px; }
+.modal-card img { width: 140px; height: 140px; object-fit: contain; margin-bottom: 12px; }
+.modal-card img[src=""] { display: none; }
+.prize-name { font-size: 1.4rem; font-weight: 700; margin-bottom: 20px; }
+.modal-card button {
+  background: #ff6b6b; color: #fff; border: none;
+  padding: 12px 28px; border-radius: 999px;
+  font-size: 1rem; font-weight: 700; cursor: pointer;
+}
+@keyframes pop { from { transform: scale(.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }

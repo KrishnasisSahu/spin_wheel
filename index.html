@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spin & Win</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1 id="title">Spin & Win!</h1>
+
+    <div class="wheel-wrap">
+      <div class="pointer"></div>
+      <canvas id="wheel" width="600" height="600"></canvas>
+      <button id="spinBtn" class="hub">SPIN</button>
+    </div>
+
+    <p id="status" class="status">Tap SPIN to try your luck</p>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <h2>🎉 You won!</h2>
+      <img id="prizeImg" alt="" />
+      <p id="prizeName" class="prize-name"></p>
+      <button id="closeBtn">Awesome</button>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
