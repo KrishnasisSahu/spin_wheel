@@ -9,11 +9,11 @@
               Current total = 100, so each weight is its % chance. 0 = never wins.
 */
 const PRIZES = [
-  { label: "Tempered\nGlass", image: "images/tempered-glass.png", color: "#1e88ff", weight: 25 },
-  { label: "Earphones",       image: "images/earphones.png",      color: "#2fcf2f", weight: 10 },
+  { label: "Tempered\nGlass", image: "images/tempered-glass.png", color: "#1e88ff", weight: 27 },
+  { label: "Earphones",       image: "images/earphones.png",      color: "#2fcf2f", weight: 15 },
   { label: "Data\nCable",     image: "images/data-cable.png",     color: "#9b2fe0", weight: 15 },
-  { label: "Neckband",        image: "images/neckband.png",       color: "#ff8a00", weight: 3 },
-  { label: "Sticker",         image: "images/sticker.png",        color: "#22c55e", weight: 35 },
+  { label: "Neckband",        image: "images/neckband.png",       color: "#ff8a00", weight: 1 },
+  { label: "Sticker",         image: "images/sticker.png",        color: "#22c55e", weight: 30 },
   { label: "Mobile\nStand",   image: "images/mobile-stand.png",   color: "#ff2fa0", weight: 12 },
 ];
 
