@@ -1,26 +1,26 @@
 /* =========================================================
    WHEEL SETTINGS — edit this file to customise your wheel
    =========================================================
-   • Number of slices = number of items in PRIZES.
-     Add or remove entries to change how many partitions the wheel has (2–24 works well).
-   • image  : path to a picture inside the /images folder (png, jpg, webp, svg).
-              Use null if you want text only.
-   • color  : slice background colour.
-   • weight : chance of winning relative to the others (1 = normal, 2 = twice as likely,
-              0 = never wins). Leave all at 1 for a fair wheel.
+   • Number of slices = number of items in PRIZES (clockwise, first one under the pointer).
+   • label  : text on the slice. Use \n to break onto two lines.
+   • image  : picture inside the /images folder (png, jpg, webp, svg). null = text only.
+   • color  : slice colour.
+   • weight : chance of winning (1 = normal, 2 = twice as likely, 0 = never wins).
 */
 const PRIZES = [
-  { label: "Gift Box",   image: "images/prize1.svg", color: "#ff6b6b", weight: 1 },
-  { label: "₹500 Cash",  image: "images/prize2.svg", color: "#ffd166", weight: 1 },
-  { label: "20% Coupon", image: "images/prize3.svg", color: "#06d6a0", weight: 1 },
-  { label: "Smartphone", image: "images/prize4.svg", color: "#4cc9f0", weight: 1 },
-  { label: "Coffee Mug", image: "images/prize5.svg", color: "#9b5de5", weight: 1 },
-  { label: "Try Again",  image: "images/prize6.svg", color: "#f15bb5", weight: 1 },
+  { label: "Tempered\nGlass", image: "images/tempered-glass.png", color: "#1e88ff", weight: 1 },
+  { label: "Earphones",       image: "images/earphones.png",      color: "#2fcf2f", weight: 1 },
+  { label: "Data\nCable",     image: "images/data-cable.png",     color: "#9b2fe0", weight: 1 },
+  { label: "Neckband",        image: "images/neckband.png",       color: "#ff8a00", weight: 1 },
+  { label: "Sticker",         image: "images/sticker.png",        color: "#22c55e", weight: 1 },
+  { label: "Mobile\nStand",   image: "images/mobile-stand.png",   color: "#ff2fa0", weight: 1 },
 ];
 
 const SETTINGS = {
-  title: "Spin & Win!",
+  title: "Spin & Win Free",
+  subtitle: "Quick Mobile Service · iCare",
   spinDurationMs: 5000,   // how long the wheel spins
-  minFullTurns: 5,        // extra full rotations before stopping
+  minFullTurns: 6,        // extra full rotations before stopping
   maxSpinsPerUser: 0,     // 0 = unlimited; otherwise limited per browser
+  rimBulbs: 24,           // number of lights on the gold rim
 };

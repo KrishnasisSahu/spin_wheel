@@ -1,4 +1,4 @@
-Put your prize pictures in this folder (png, jpg, webp or svg).
-Then open config.js and set each prize's "image" to "images/your-file-name.png".
-Square images with transparent backgrounds look best (around 200x200 px or larger).
-The prize1-6.svg files are just placeholders - replace or delete them.
+Prize pictures for the wheel. File names must match the "image" paths in config.js:
+  tempered-glass.png, earphones.png, data-cable.png, neckband.png, sticker.png, mobile-stand.png
+These were cropped from the poster. To use better photos, save them here with the SAME names
+(square PNGs with transparent background, ~300x300 px, look best).
